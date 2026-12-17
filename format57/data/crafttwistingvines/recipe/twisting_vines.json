@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "nnn",
+        "nvn",
+        "nnn"
+    ],
+    "key": {
+        "n": "minecraft:netherrack",
+        "v": "minecraft:vine"
+    },
+    "result": {
+        "id": "minecraft:twisting_vines",
+        "count":3
+    }
+}
